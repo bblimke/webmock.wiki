@@ -1,5 +1,3 @@
-# WebMock API
-
 #### **Stub a request**
 ```
 stub_http_request(method, uri)
