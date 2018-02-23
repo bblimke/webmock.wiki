@@ -3,6 +3,7 @@
 stub_http_request(method, uri)
 stub_request(method, uri)
 ```
+More details can be found in [README](https://github.com/bblimke/webmock/blob/master/README.md) file
 
 #### **Create new pattern**
 ```
