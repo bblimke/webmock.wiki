@@ -1,9 +1,15 @@
+## **Test::Unit** 
+is an xUnit family unit testing framework for Ruby. 
+
+More info on the framework can be found here http://test-unit.github.io/
+
+### Usage
 Add the following code to `test/test_helper.rb`
 
 ```ruby
 require 'webmock/test_unit'
 ```
-### Setting expectations in Test::Unit
+### Setting expectations
 
 ```ruby
 require 'webmock/test_unit'
@@ -38,7 +44,7 @@ Net::HTTP.get('www.example.com', '/')    # ===> Success
 assert_requested(:get, "http://www.example.com")    # ===> Success
 ```
 
-### Setting expectations in Test::Unit on the stub
+### Setting expectations on the stub
 
 ```ruby
 stub_get = stub_request(:get, "www.example.com")
