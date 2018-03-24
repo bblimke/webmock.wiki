@@ -1,4 +1,4 @@
-## WebMock
+# WebMock
 
 * [Home](https://github.com/bblimke/webmock/wiki)
 * [Enabling and Disabling WebMock](https://github.com/bblimke/webmock/wiki/Enabling-and-Disabling-WebMock)
